@@ -51,5 +51,4 @@ jobs:
         with:
           name: TaskHelp-APK
           path: extracted/TaskAlarm_Android_Project/app/build/outputs/apk/debug/app-debug.apk
-          if-no-files-
-          found: error
+          if-no-files-found: error
